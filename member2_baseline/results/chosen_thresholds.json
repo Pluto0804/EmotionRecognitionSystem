@@ -1,0 +1,14 @@
+{
+  "tfidf_logistic_regression": {
+    "threshold": 0.7000000000000002,
+    "val_micro_f1": 0.5288912826036778
+  },
+  "tfidf_linear_svm": {
+    "threshold": 0.5000000000000001,
+    "val_micro_f1": 0.5153712296983759
+  },
+  "tfidf_complement_nb": {
+    "threshold": 0.7000000000000002,
+    "val_micro_f1": 0.4534406168803956
+  }
+}

@@ -1,0 +1,4 @@
+﻿split,original_samples,final_samples,removed_empty,removed_duplicates,avg_label_count,min_text_length,max_text_length,mean_text_length,median_text_length
+train,43410,43226,0,184,1.1774,2,703,68.6777,65.0
+val,5426,5423,0,3,1.1759,5,187,68.3268,65.0
+test,5427,5421,0,6,1.1664,5,184,67.9469,65.0

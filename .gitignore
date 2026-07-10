@@ -1,0 +1,32 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+
+# Course-only and generated files
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.pdf
+*.zip
+*.xlsx
+*.mp4
+docx_render_check/
+_report_media/
+_report_render/
+.agents/
+
+# Datasets and model artifacts
+data/processed/
+data/raw/
+goemotions/
+models/
+**/outputs/
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
