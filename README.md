@@ -14,12 +14,12 @@ An end-to-end text emotion recognition project based on the GoEmotions dataset. 
 
 ```text
 .
-├── showcase/                     # Streamlit demo app
-├── goemotions_member3_transformer/ # Transformer training and prediction code
-├── member2_baseline/             # TF-IDF baseline experiments
-├── data/                         # Preprocessing script, figures, and summary stats
-├── .env.example                  # Environment variable template
-└── README.md
++-- showcase/                     # Streamlit demo app
++-- goemotions_member3_transformer/ # Transformer training and prediction code
++-- member2_baseline/             # TF-IDF baseline experiments
++-- data/                         # Preprocessing script, figures, and summary stats
++-- .env.example                  # Environment variable template
++-- README.md
 ```
 
 Large generated files are intentionally not committed, including model weights, raw processed datasets, videos, zip archives, and private key spreadsheets.
@@ -49,6 +49,18 @@ models/best_model
 ```
 
 The model directory should contain files such as `config.json`, tokenizer files, `model.safetensors`, `label_names.json`, and optionally `best_threshold.txt`.
+
+You can download the trained RoBERTa model from the project Releases page:
+
+```text
+https://github.com/Pluto0804/EmotionRecognitionSystem/releases
+```
+
+Download `best_model.zip`, unzip it, and place the extracted `best_model` folder under:
+
+```text
+models/best_model
+```
 
 Run the app:
 
